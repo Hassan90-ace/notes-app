@@ -1,0 +1,10 @@
+services:
+  notes-app:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - notes-data:/app/data   # keeps the database when the container restarts
+
+volumes:
+  notes-data:
